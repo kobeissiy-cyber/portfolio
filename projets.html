@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projets - Portfolio de PRENOM NOM</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar md:navbar-expand bg-1">
+      <a class="navbar-brand" href="index.html">PRENOM NOM</a>
+      <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <dialog class="drawer drawer-end" id="menu">
+        <div class="drawer-body">
+          <ul class="nav navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+            <li class="nav-item"><a class="nav-link" href="projets.html">Projets</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </dialog>
+      <button class="btn-solid theme-primary" id="bouton-theme" type="button">Mode sombre</button>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Mes projets</h1>
+    <p>Quelques projets réalisés pendant mon premier semestre.</p>
+
+    <section class="row mt-5">
+      <div class="col-12 md:col-6 lg:col-4 mb-7">
+        <article class="card h-100 projet">
+          <div class="card-body">
+            <h3 class="card-title">TITRE PROJET 1</h3>
+            <p class="card-text">Description courte du projet 1 : ce que j'ai fait et ce que j'ai appris.</p>
+            <p><span class="badge">HTML</span> <span class="badge">CSS</span></p>
+            <a class="btn-solid theme-primary" href="#">Voir le projet</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-12 md:col-6 lg:col-4 mb-7">
+        <article class="card h-100 projet">
+          <div class="card-body">
+            <h3 class="card-title">TITRE PROJET 2</h3>
+            <p class="card-text">Description courte du projet 2 : ce que j'ai fait et ce que j'ai appris.</p>
+            <p><span class="badge">Docker</span> <span class="badge">GitHub</span></p>
+            <a class="btn-solid theme-primary" href="#">Voir le projet</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-12 md:col-6 lg:col-4 mb-7">
+        <article class="card h-100 projet">
+          <div class="card-body">
+            <h3 class="card-title">Ce portfolio</h3>
+            <p class="card-text">Mon site personnel en 3 pages, réalisé pour le cours de développement web front-end.</p>
+            <p><span class="badge">HTML</span> <span class="badge">CSS</span> <span class="badge">Bootstrap</span> <span class="badge">JavaScript</span></p>
+            <a class="btn-solid theme-primary" href="https://github.com/kobeissiy-cyber/portfolio" target="_blank">Voir le code</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 PRENOM NOM</p>
+  </footer>
+
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
