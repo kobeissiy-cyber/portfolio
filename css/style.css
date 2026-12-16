@@ -12,6 +12,7 @@ img {
 
 /* ===== Variables ===== */
 :root {
+  color-scheme: light; /* Bootstrap reste en clair par défaut */
   --bleu: #2563eb;
   --bleu-fonce: #1e3a8a;
   --encre: #1f2937;
@@ -26,6 +27,7 @@ img {
 
 /* mode sombre (activé par le JavaScript) */
 body.sombre {
+  color-scheme: dark;
   --encre: #e5e7eb;
   --fond: #111827;
   --carte: #1f2937;
