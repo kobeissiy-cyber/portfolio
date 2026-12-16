@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accueil - Portfolio de PRENOM NOM</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar md:navbar-expand bg-1">
+      <a class="navbar-brand" href="index.html">PRENOM NOM</a>
+      <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <dialog class="drawer drawer-end" id="menu">
+        <div class="drawer-body">
+          <ul class="nav navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+            <li class="nav-item"><a class="nav-link" href="projets.html">Projets</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </dialog>
+      <button class="btn-solid theme-primary" id="bouton-theme" type="button">Mode sombre</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="presentation">
+      <img src="assets/photo.svg" alt="Illustration de PRENOM NOM" width="160">
+      <div>
+        <h1>Bonjour, je suis PRENOM NOM</h1>
+        <p>Étudiant en <strong>Bachelor 1 Informatique et IA</strong>. J'apprends le développement web : HTML, CSS, Bootstrap et un peu de JavaScript.</p>
+        <p>Ce portfolio présente mes premiers projets.</p>
+        <a class="btn-solid theme-primary mt-5" href="projets.html">Voir mes projets</a>
+      </div>
+    </section>
+
+    <section class="mt-5">
+      <h2>Ce que j'ai appris</h2>
+      <div class="row">
+        <div class="col-12 md:col-4">
+          <div class="competence">
+            <h3>HTML</h3>
+            <p>Structure d'une page, balises sémantiques et formulaires.</p>
+          </div>
+        </div>
+        <div class="col-12 md:col-4">
+          <div class="competence">
+            <h3>CSS</h3>
+            <p>Sélecteurs, box model, Flexbox, Grid et responsive.</p>
+          </div>
+        </div>
+        <div class="col-12 md:col-4">
+          <div class="competence">
+            <h3>Bootstrap</h3>
+            <p>Grille, navbar, cartes et boutons.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 PRENOM NOM</p>
+  </footer>
+
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
