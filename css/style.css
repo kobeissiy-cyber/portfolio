@@ -1,0 +1,198 @@
+/* ===== Remise à zéro ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ===== Variables ===== */
+:root {
+  --bleu: #2563eb;
+  --bleu-fonce: #1e3a8a;
+  --encre: #1f2937;
+  --fond: #f5f7fb;
+  --carte: #ffffff;
+  --bordure: #dbe2ef;
+  --ombre: rgba(30, 58, 138, 0.08);
+
+  /* couleur principale de Bootstrap */
+  --bs-primary-base: #2563eb;
+}
+
+/* mode sombre (activé par le JavaScript) */
+body.sombre {
+  --encre: #e5e7eb;
+  --fond: #111827;
+  --carte: #1f2937;
+  --bordure: #374151;
+  --ombre: rgba(0, 0, 0, 0.3);
+}
+
+/* ===== Base ===== */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.5;
+  color: var(--encre);
+  background-color: var(--fond);
+}
+
+h1 {
+  color: var(--bleu);
+  margin-bottom: 1rem;
+}
+
+h2 {
+  margin-bottom: 1rem;
+}
+
+p {
+  margin-bottom: 0.75rem;
+}
+
+/* ===== En-tête ===== */
+header {
+  background-color: var(--carte);
+  border-bottom: 1px solid var(--bordure);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 12px 24px;
+}
+
+nav a {
+  color: var(--encre);
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: var(--bleu);
+}
+
+/* lien de la page actuelle (classe ajoutée par le JavaScript) */
+nav a.actif {
+  color: var(--bleu);
+  font-weight: bold;
+}
+
+/* ===== Contenu ===== */
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+/* Accueil : photo + texte côte à côte */
+.presentation {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  padding: 32px;
+  background-color: var(--carte);
+  border: 1px solid var(--bordure);
+  border-radius: 16px;
+  box-shadow: 0 4px 12px var(--ombre);
+}
+
+.presentation img {
+  border-radius: 50%;
+}
+
+.presentation div {
+  flex: 1;
+}
+
+.competence {
+  height: 100%;
+  padding: 20px;
+  margin-bottom: 20px;
+  background-color: var(--carte);
+  border-left: 4px solid var(--bleu);
+  border-radius: 8px;
+}
+
+.competence h3 {
+  margin-top: 0;
+}
+
+/* Projets : cartes */
+.projet {
+  background-color: var(--carte);
+  color: var(--encre);
+  border: 1px solid var(--bordure);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px var(--ombre);
+}
+
+.projet .card-body {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.projet h3 {
+  margin-top: 0;
+  color: var(--bleu);
+}
+
+.projet a {
+  margin-top: auto;
+  align-self: flex-start;
+}
+
+.badge {
+  background-color: var(--bleu-fonce);
+  color: #ffffff;
+}
+
+/* Contact : liens utiles en grille */
+.liens ul {
+  display: grid;
+  gap: 12px;
+  list-style: none;
+}
+
+.liens a {
+  display: block;
+  padding: 12px 16px;
+  background-color: var(--carte);
+  color: var(--bleu);
+  border: 1px solid var(--bordure);
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.liens a:hover {
+  border-color: var(--bleu);
+}
+
+/* ===== Pied de page ===== */
+footer {
+  text-align: center;
+  padding: 24px;
+  margin-top: 40px;
+  border-top: 1px solid var(--bordure);
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 768px) {
+  .presentation {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  main {
+    padding: 16px;
+  }
+}
