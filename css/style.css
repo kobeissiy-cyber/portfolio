@@ -69,6 +69,7 @@ header {
   max-width: 960px;
   margin: 0 auto;
   padding: 12px 24px;
+  background-color: var(--carte);
 }
 
 nav a {
