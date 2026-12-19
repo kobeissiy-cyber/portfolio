@@ -12,27 +12,23 @@ img {
 
 /* ===== Variables ===== */
 :root {
-  color-scheme: light; /* Bootstrap reste en clair par défaut */
-  --bleu: #2563eb;
-  --bleu-fonce: #1e3a8a;
-  --encre: #1f2937;
-  --fond: #f5f7fb;
+  --bleu: #1f5f99;
+  --bleu-fonce: #163f66;
+  --encre: #222222;
+  --fond: #f4f4f1;
   --carte: #ffffff;
-  --bordure: #dbe2ef;
-  --ombre: rgba(30, 58, 138, 0.08);
+  --bordure: #dddddd;
 
   /* couleur principale de Bootstrap */
-  --bs-primary-base: #2563eb;
+  --bs-primary-base: #1f5f99;
 }
 
 /* mode sombre (activé par le JavaScript) */
-body.sombre {
-  color-scheme: dark;
-  --encre: #e5e7eb;
-  --fond: #111827;
-  --carte: #1f2937;
-  --bordure: #374151;
-  --ombre: rgba(0, 0, 0, 0.3);
+.sombre {
+  --encre: #eeeeee;
+  --fond: #1b1b1b;
+  --carte: #262626;
+  --bordure: #3a3a3a;
 }
 
 /* ===== Base ===== */
@@ -60,7 +56,6 @@ p {
 /* ===== En-tête ===== */
 header {
   background-color: var(--carte);
-  border-bottom: 1px solid var(--bordure);
 }
 
 .navbar {
@@ -74,19 +69,13 @@ header {
   background-color: var(--carte);
 }
 
-nav a {
+.navbar a {
   color: var(--encre);
   text-decoration: none;
 }
 
-nav a:hover {
+.navbar a:hover {
   color: var(--bleu);
-}
-
-/* lien de la page actuelle (classe ajoutée par le JavaScript) */
-nav a.actif {
-  color: var(--bleu);
-  font-weight: bold;
 }
 
 /* ===== Contenu ===== */
@@ -105,7 +94,6 @@ main {
   background-color: var(--carte);
   border: 1px solid var(--bordure);
   border-radius: 16px;
-  box-shadow: 0 4px 12px var(--ombre);
 }
 
 .presentation img {
@@ -121,7 +109,7 @@ main {
   padding: 20px;
   margin-bottom: 20px;
   background-color: var(--carte);
-  border-left: 4px solid var(--bleu);
+  border: 2px solid var(--bleu);
   border-radius: 8px;
 }
 
@@ -135,7 +123,6 @@ main {
   color: var(--encre);
   border: 1px solid var(--bordure);
   border-radius: 12px;
-  box-shadow: 0 4px 12px var(--ombre);
 }
 
 .projet .card-body {
@@ -163,7 +150,10 @@ main {
 .liens ul {
   display: grid;
   gap: 12px;
-  list-style: none;
+}
+
+.liens li {
+  display: block;
 }
 
 .liens a {
@@ -177,22 +167,21 @@ main {
 }
 
 .liens a:hover {
-  border-color: var(--bleu);
+  border: 1px solid var(--bleu);
 }
 
 /* ===== Pied de page ===== */
 footer {
-  text-align: center;
+  display: flex;
+  justify-content: center;
   padding: 24px;
   margin-top: 40px;
-  border-top: 1px solid var(--bordure);
 }
 
 /* ===== Mobile ===== */
 @media (max-width: 768px) {
   .presentation {
     flex-direction: column;
-    text-align: center;
   }
 
   main {
