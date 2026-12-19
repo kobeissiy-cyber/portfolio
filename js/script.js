@@ -1,32 +1,27 @@
 // 1. Bouton mode sombre
-const boutonTheme = document.querySelector("#bouton-theme");
+const body = document.querySelector("body");
+const bouton = document.querySelector(".btn-sombre");
+let sombre = false;
 
-function changerTheme() {
-  document.body.classList.toggle("sombre");
-
-  if (document.body.classList.contains("sombre") === true) {
-    boutonTheme.textContent = "Mode clair";
+function basculer() {
+  body.classList.toggle("sombre");
+  if (sombre === false) {
+    sombre = true;
+    bouton.textContent = "Mode clair";
   } else {
-    boutonTheme.textContent = "Mode sombre";
+    sombre = false;
+    bouton.textContent = "Mode sombre";
   }
 }
 
-boutonTheme.addEventListener("click", changerTheme);
+bouton.addEventListener("click", basculer);
 
-// 2. Mettre en avant le lien de la page actuelle
-const pages = ["index.html", "projets.html", "contact.html"];
-let pageActuelle = "index.html";
+// 2. Nombre de projets dans le titre (seulement sur la page Projets)
+const titre = document.querySelector("#titre-projets");
 
-for (const page of pages) {
-  if (window.location.pathname.endsWith(page) === true) {
-    pageActuelle = page;
-  }
-}
-
-const liens = document.querySelectorAll(".nav-link");
-
-for (const lien of liens) {
-  if (lien.getAttribute("href") === pageActuelle) {
-    lien.classList.add("actif");
-  }
+if (titre === null) {
+  console.log("Pas de titre de projets sur cette page");
+} else {
+  const projets = ["Application pour le travail de mon père", "Projet d'équipe Scrubas", "Ce portfolio"];
+  titre.textContent = `Mes projets (${projets.length})`;
 }
